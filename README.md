@@ -1,5 +1,11 @@
 # UX-Deck
 
+## 入口
+
+[專案索引](MASTER_INDEX.md) · [元件展示](showcases.html) · [設計變數](tokens)
+
+## 專案說明
+
 > **專注於多專案跨平台一致性與差異化體驗的 UX 技能庫 (Design System & Skills Deck)**  
 > 統一設計底層規範（8pt 網格、語意色彩、WCAG AA 對比、流暢動效），同時為各關聯專案打造專屬且優雅精緻的獨特視覺風格。
 
